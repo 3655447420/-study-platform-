@@ -1,0 +1,11 @@
+{
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "forwardPorts": [5173],
+  "portsAttributes": {
+    "5173": {
+      "label": "学习平台",
+      "onAutoForward": "openPreview"
+    }
+  },
+  "postCreateCommand": "npm create vite@latest . -- --template react && npm i && npm i -D vite-plugin-pwa"
+}
